@@ -1,0 +1,60 @@
+  body {
+    background-image: url("background.jpeg");
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+  
+  .container {
+    display: flex;
+    flex-direction: column; /* logo on top, then photobooth+text */
+    align-items: flex-start;
+    padding: 3% 5%;
+    gap: 20px;
+  }
+  
+  /* logo */
+  .title img {
+    width: 350px;
+    height: auto;
+  }
+  
+  /* photobooth + text row */
+  .content {
+    display: flex;
+    align-items: center; /* centers vertically with photobooth */
+    gap: 20px; /* space between photo and text */
+  }
+  
+  /* photobooth */
+  .photobooth img {
+    width: 220px;
+    height: auto;
+  }
+
+  .text-section {
+    color: #fff;
+    max-width: 400px;
+    font-family: 'Helvetica Neue', sans-serif;
+  }
+  
+  .text-section h1 {
+    font-size: 3.5rem;
+    margin: 0 0 10px;
+    text-transform: lowercase;
+  }
+
+  .text-section p {
+    font-size: 1.5rem;
+    margin: 0 0 10px;
+    text-transform: lowercase;
+  }
+  
+  .description {
+    font-family: 'Helvetica Neue', sans-serif;
+    font-size: 1rem;
+    color: #fff;
+    line-height: 1.6;
+    max-width: 400px;
+  }
+  
